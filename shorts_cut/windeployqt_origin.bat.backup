@@ -1,0 +1,2 @@
+call G:\softwares\Qt_5.15.12\5.15.2\mingw81_64\bin\qtenv2.bat && windeployqt G:\Projects\projects_others\qwen_ocr\shorts_cut\bin\shorts_cut.exe
+pause

@@ -1,0 +1,1 @@
+cd .. && poetry run python ./shorts_cut/ocr_server_fastapi.py

@@ -1,0 +1,7 @@
+est参数则进入测试模式
+lication::arguments();
+t")) {
+口
+e("截图工具");
+s(Qt::FramelessWindowHi
+Qt::WA_TranslucentBackg
