@@ -44,9 +44,9 @@ database:
 
 
 
-识别结果保存在：G:\Projects\projects_others\qwen_ocr\qwen_ocr\ai_respond.txt，每次覆盖写。并且识别结果保存到剪贴板。
+识别结果保存在：qwen_ocr\ai_respond.txt，每次覆盖写。并且识别结果保存到剪贴板。
 
-截图保存在G:\Projects\projects_others\qwen_ocr\temp_screenshots，数量超过20张的时候，删除最早的图片。
+截图保存在qwen_ocr\temp_screenshots，数量超过20张的时候，删除最早的图片。
 
 
 
@@ -60,7 +60,7 @@ database:
 
 或者你可以用下面这个工具：
 
-G:\Projects\projects_others\qwen_ocr\shorts_cut\bin\shorts_cut.exe
+shorts_cut\bin\shorts_cut.exe
 
 
 
