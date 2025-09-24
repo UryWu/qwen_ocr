@@ -18,7 +18,7 @@ playwright install chromium
 
 ## 账号配置
 
-打开.\qwen_ocr\config.yml
+创建或打开.\qwen_ocr\config.yml
 
 这里是你的qwen账号的注册邮箱和密码。
 
@@ -28,19 +28,23 @@ database:
   password: <密码>
 ```
 
-没有的话，去这里`https://chat.qwen.ai/`注册一个账号。在当前设备上首次登录后，登录信息会保存在.\qwen_ocr\login_state.json。每次启动OCR服务就不需要重新登录了。
+没有的话，去这里[通义千问](https://chat.qwen.ai/)注册一个账号。在当前设备上首次登录后，登录信息会保存在.\qwen_ocr\login_state.json。每次启动OCR服务就不需要重新登录了。
 
 
 
-## 启动服务
+## 启动OCR服务
 
-双击start_ocr_server.bat后，等待加载完成，出现网址后双击start_ocr_client.bat。
+双击start_ocr_server.bat后启动OCR服务，等待加载完成，出现网址http://127.0.0.1:5000后，双击start_ocr_client.bat来上传图片。
 
 >start_ocr_server.bat启动的是.\qwen_ocr\ocr_server_fastapi.py
 >
 >start_ocr_client.bat启动的是.\qwen_ocr\upload_ocr.py
 
-识别结果保存在：G:\Projects\projects_others\qwen_ocr\qwen_ocr\ai_respond.txt，每次覆盖写。
+如果你用的pip安装环境而不是poetry，那么你需要把start_ocr_server.bat、start_ocr_client.bat中的poetry run字样删掉。
+
+
+
+识别结果保存在：G:\Projects\projects_others\qwen_ocr\qwen_ocr\ai_respond.txt，每次覆盖写。并且识别结果保存到剪贴板。
 
 截图保存在G:\Projects\projects_others\qwen_ocr\temp_screenshots，数量超过20张的时候，删除最早的图片。
 
@@ -52,7 +56,9 @@ database:
 
 ## 截图上传工具
 
-上面的start_ocr_client.bat不太好用，每次只传桌面上的1.png图片，用下面这个工具：
+上面的start_ocr_client.bat不太好用，每次只传桌面上的1.png，使用时你需要把脚本当中图片的路径改为自己的。
+
+或者你可以用下面这个工具：
 
 G:\Projects\projects_others\qwen_ocr\shorts_cut\bin\shorts_cut.exe
 
@@ -71,8 +77,7 @@ alt+f1的时候，鼠标指针没有变为十字架，按多下鼠标左键，�
 - 🚀 **性能更强**：FastAPI 基于 Starlette 和 Pydantic，异步支持更好。
 - 📚 **自带文档**：访问 `/docs` 可交互式测试 API。
 - 🔧 **类型安全**：代码更健壮，错误更早暴露。
-- 🔄 **无缝替换**：AHK 脚本只需微调，用户体验不变。
-- :happy: **免费白嫖**：疯狂白嫖qwen大模型的OCR功能，无需任何资费。大模型的OCR强于普通的OCR接口。
+- 😀 **免费白嫖**：疯狂白嫖qwen大模型的OCR功能，无需任何资费。大模型的OCR强于普通的OCR接口，识别率100%。
 
 ## 文件解释
 
